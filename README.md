@@ -27,6 +27,8 @@ Kafra leverages multiple revenue models to ensure sustainable growth and a thriv
 
 ## **Official Links**
 - **Website**: [https://kafra.ai](https://kafra.ai)
+- **KAFRA Prime**: [https://prime.kafra.ai/landing](https://prime.kafra.ai/landing) — decision-support dashboard for XAUUSD & BTCUSD (Buy & Sell zones, Entry / TP / SL). Analytical tool only. Not auto-trading.
+- **Press Kit**: [https://prime.kafra.ai/press](https://prime.kafra.ai/press)
 - **X**: [https://x.com/KAFRAC0RP](https://x.com/KAFRAC0RP)  
 - **Telegram**: [https://t.me/zeny_KafraCorp](https://t.me/zeny_KafraCorp)  
 - **Discord**: [https://discord.gg/ZfjncRxDxJ](https://discord.gg/ZfjncRxDxJ)
